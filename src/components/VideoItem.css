@@ -1,0 +1,27 @@
+/* src/components/VideoItem.css */
+.video-item {
+    width: 250px;
+    text-align: center;
+    margin-left:300px;
+    flex-wrap: wrap;
+    justify-content: flex-start; 
+    gap: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Add shadow for better aesthetics */
+    box-sizing:border-box
+
+
+  
+}
+
+.channel-name{
+    width: 100%;
+    height: auto;
+    text-align: center;
+    color: gray;
+}
+.video-title{
+    width: 100%;
+    height: auto;
+    text-align: center;
+    font-weight: bold;
+}

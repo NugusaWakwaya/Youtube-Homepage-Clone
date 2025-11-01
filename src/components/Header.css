@@ -1,0 +1,95 @@
+.header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+    gap: 5px;
+}
+
+.logo-img {
+    height: 40px; /* Adjust height as needed */
+}
+
+.search-container {
+    
+    position: relative; /* Position relative for absolute positioning of the icons */
+    flex: 1; /* Take up available space */
+}
+
+.search-input {
+    width: 100%; /* Full width */
+    padding: 10px 40px 10px 40px; /* Add padding for text and icon space */
+    border: 1px solid #ccc;
+    border-radius: 20px; /* Rounded corners */
+    box-sizing: border-box; /* Include padding in width */
+}
+
+.clear-icon {
+    position: absolute;
+    right: 40px; /* Position the clear button */
+    top: 50%; /* Center vertically */
+    transform: translateY(-50%); /* Adjust for vertical centering */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 18px; /* Adjust size */
+    color: #606060; /* Color for clear button */
+    
+}
+
+.search-icon {
+    position: absolute;
+    right: 10px; /* Position the search icon */
+    top: 50%; /* Center vertically */
+    transform: translateY(-50%); /* Adjust for vertical centering */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 20px; /* Adjust icon size */
+    color: #cbafaf; /* Icon color */
+
+}
+.search-icon:hover,.clear-icon:hover {
+    background-color: #cbafaf; /* Light background on hover */
+}
+
+.voice-search {
+    margin-left: 10px; /* Add space between search and voice icon */
+    cursor: pointer; /* Pointer cursor for voice search icon */
+}
+.voice-search:hover {
+    color: #cbafaf; /* Change color on hover */
+}
+
+.user-options {
+    display: flex;
+    align-items: center;
+    margin-left: 20px; /* Space from the search bar */
+}
+
+.create-button {
+    margin-right: 10px; /* Space between buttons */
+    padding: 5px 10px; /* Adjust padding */
+    border: none;
+    border-radius: 20px;
+    background-color: #ccc; /* YouTube red */
+    color: black; /* Text color */
+    cursor: pointer; /* Pointer cursor */
+}
+.create-button:hover{
+    background-color: #b08989; /* Darker on hover */
+}
+
+.sign-in-button {
+    padding: 5px 10px; /* Adjust padding */
+    border: none;
+    border-radius: 20px;
+    background-color: #ccc; /* Background color */
+    cursor: pointer; /* Pointer cursor */
+}
+.sign-in-button:hover{
+    background-color: #b08989; /* Darker on hover */
+}
